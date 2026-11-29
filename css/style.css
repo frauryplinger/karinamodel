@@ -160,3 +160,5 @@ body.viewer-open{overflow:hidden}
 /* Foto-Ansicht: Bildbeschreibung nicht anzeigen (bleibt für Screenreader erhalten) */
 .viewer-top{justify-content:flex-end}
 .viewer-top p{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* Snaps-Video im Fotostreifen: gleiche Höhe wie die Snap-Fotos (2:3) */
+.strip.snaps .video-card video{aspect-ratio:2/3;object-fit:cover}

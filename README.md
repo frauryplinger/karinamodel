@@ -37,6 +37,7 @@ favicon.svg, favicon-32.png, apple-touch-icon.png   Symbol im Browser-Tab
 ```
 
 Die Fotos heißen nach ihrer Herkunft im Portfolio-PDF: `pdf-07-01` = PDF-Seite 7, erstes Foto von links.
+Neuere Fotos, die nicht aus dem PDF stammen, heißen nach dem Shooting, z. B. `glamme-01` bis `glamme-03` (Beauty-Shooting GlamMe/BrowMe, erste Reihe im Portfolio).
 
 ## Texte ändern (Schritt für Schritt)
 
@@ -71,7 +72,7 @@ Die Bildbeschreibung (`alt="…"`) gleich hinter dem Foto bitte passend zum neue
 ## Videos
 
 Alle Video-Kacheln spielen das Video direkt auf der Seite ab (Ordner `video/`, Titelbilder in `img/video/`):
-1 Snaps-Video, 19 Videos unter „Работы в видео“ und 15 UGC-Videos.
+1 Snaps-Video (im Snaps-Streifen an Position 2), 19 Videos unter „Работы в видео“ und 15 UGC-Videos.
 Ein Video wird erst geladen, wenn jemand auf Play tippt – die Seite bleibt also schnell.
 
 Neue Videos bitte nicht in Originalgröße hochladen (Handy-Videos sind oft 30 MB und mehr).
