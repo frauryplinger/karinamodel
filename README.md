@@ -37,6 +37,7 @@ favicon.svg, favicon-32.png, apple-touch-icon.png   Symbol im Browser-Tab
 ```
 
 Die Fotos heißen nach ihrer Herkunft im Portfolio-PDF: `pdf-07-01` = PDF-Seite 7, erstes Foto von links.
+Das Portfolio hat 69 Fotos in 23 Reihen (je Reihe ein Shooting): Reihe 1 GlamMe/BrowMe, Reihe 3 LashMe, sonst in der Reihenfolge der Portfolio-PDFs.
 Neuere Fotos, die nicht aus dem PDF stammen, heißen nach dem Shooting, z. B. `glamme-01` bis `glamme-03` (Beauty-Shooting GlamMe/BrowMe, erste Reihe im Portfolio).
 
 ## Texte ändern (Schritt für Schritt)
