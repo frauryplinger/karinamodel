@@ -157,3 +157,6 @@ body.viewer-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.lang summary:after{transition:none}}
 /* Direkt abspielbare Videos (statt Link zu Instagram) */
 .video-card video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#000}
+/* Foto-Ansicht: Bildbeschreibung nicht anzeigen (bleibt für Screenreader erhalten) */
+.viewer-top{justify-content:flex-end}
+.viewer-top p{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
